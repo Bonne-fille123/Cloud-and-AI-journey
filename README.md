@@ -1,7 +1,7 @@
-# Cloud-and-AI-journey
+# Cloud-and-ML-journey
 This is a documentation of my journey in to Cloud, Devops an AI engineering.
 
-Welcome to my learning journey as i grow into a Cloud Engineer, Devops Engineer, and AI(Computer Vision) engineer.
+Welcome to my learning journey as i grow into a Cloud Engineer, Devops Engineer, and ML(Computer Vision) engineer.
 This repo documents my progress, daily tasks, weekly goals, projects, and reflecttions as i build strong technical skills across:
 
     Cloud Computing(AWS)
